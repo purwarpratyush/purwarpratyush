@@ -57,6 +57,15 @@ Apr 2026 to Jun 2026, remote
 
 ## Skills
 
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/skills-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="./assets/skills-mobile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
+  <img src="./assets/skills-dark.svg" width="100%" alt="Line drawings of a terminal, a filing cabinet and a stack of plates, for languages and backend, data and cloud, and tools and practice.">
+</picture>
+</p>
+
 | Area | What I work with |
 | :-- | :-- |
 | **Languages and backend** | Java, Python, C/C++, JavaScript, Node.js, REST APIs, data structures and algorithms |
@@ -74,3 +83,10 @@ Delhi Public School Kalyanpur, Kanpur, 2019 to 2023. 94%.
 ---
 
 I'm open to internships and engineering roles in backend, data or applied AI. The quickest way to reach me is [email](mailto:er.purwarpratyush@gmail.com).
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
+  <img src="./assets/snake-dark.svg" width="100%" alt="A snake eating its way across the GitHub contribution graph.">
+</picture>
+</p>
